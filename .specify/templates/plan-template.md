@@ -29,9 +29,17 @@
 
 ## Constitution Check
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+_GATE: Must pass before Phase 0 research. Re-check after Phase 1 design._
 
-[Gates determined based on constitution file]
+**Constitution Compliance Checklist**:
+
+- [ ] **POSIX Standards Compliance**: All requirements mapped to specific IEEE Std 1003.1 sections
+- [ ] **Test-First Development**: Test cases defined before implementation planning
+- [ ] **Modular Architecture**: Clear module boundaries identified (parsing, filesystem ops, formatting, sorting, error handling)
+- [ ] **Correctness Over Performance**: Edge cases and error conditions documented
+- [ ] **Explicit Error Handling**: Error scenarios identified with stderr output requirements
+
+_Reference: `.specify/memory/constitution.md` for detailed principle definitions_
 
 ## Project Structure
 
@@ -48,6 +56,7 @@ specs/[###-feature]/
 ```
 
 ### Source Code (repository root)
+
 <!--
   ACTION REQUIRED: Replace the placeholder tree below with the concrete layout
   for this feature. Delete unused options and expand the chosen structure with
@@ -98,7 +107,7 @@ directories captured above]
 
 > **Fill ONLY if Constitution Check has violations that must be justified**
 
-| Violation | Why Needed | Simpler Alternative Rejected Because |
-|-----------|------------|-------------------------------------|
-| [e.g., 4th project] | [current need] | [why 3 projects insufficient] |
-| [e.g., Repository pattern] | [specific problem] | [why direct DB access insufficient] |
+| Violation                  | Why Needed         | Simpler Alternative Rejected Because |
+| -------------------------- | ------------------ | ------------------------------------ |
+| [e.g., 4th project]        | [current need]     | [why 3 projects insufficient]        |
+| [e.g., Repository pattern] | [specific problem] | [why direct DB access insufficient]  |
