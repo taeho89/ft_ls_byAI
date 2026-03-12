@@ -1,0 +1,23 @@
+# Build outputs
+ft_ls
+src/*.o
+src/*.d
+*.a
+*.o
+*.d
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test fixtures (generated)
+tests/fixtures/empty_dir/
+tests/fixtures/mixed_types/
+tests/fixtures/deep_tree/
